@@ -1,0 +1,9 @@
+Create a selenium web driver in a hosted site with a window within a webpage where you can browser any url and can save the webpage in html and browsing
+
+this shall be hosted in streamlit
+
+the browser can be chosen
+
+brave/edge/chrome/firefox
+
+    

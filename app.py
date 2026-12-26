@@ -217,7 +217,7 @@ def capture_mhtml(driver) -> bytes | None:
 # UI
 # ----------------------------------------------------------------------------
 
-st.set_page_config(page_title="Decepticon Quest Browser", page_icon="🌐", layout="wide")
+st.set_page_config(page_title="Decepticon Browser", page_icon="", layout="wide")
 st.markdown(
     """
     <style>
@@ -229,7 +229,7 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.header("🌐 Browser engine")
+    st.header("Browser engine")
     browser = st.selectbox("Browser", BROWSERS, index=0)
     headless = st.toggle("Headless (required on hosted servers)", value=True)
     c1, c2 = st.columns(2)
@@ -267,7 +267,7 @@ with st.sidebar:
     else:
         st.caption("Nothing yet.")
 
-st.title("Decepticon Quest · Selenium Browser")
+st.title("Decepticon · Selenium Browser")
 
 driver = ss.driver
 if driver is None:
